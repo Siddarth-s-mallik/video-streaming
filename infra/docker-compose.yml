@@ -1,0 +1,5 @@
+# Placeholder docker-compose for the video-streaming project
+version: '3.8'
+
+services:
+  # Kafka, Zookeeper, Flink, and others will be added here in later steps
